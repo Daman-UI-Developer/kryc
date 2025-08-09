@@ -1,0 +1,2227 @@
+@media only screen and (min-width:1000px) and (max-width:1150px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar h1 {
+	margin: 0px 0;
+	margin-top: 8px;
+	margin-right: 10px !important;
+}
+.strip-innar h1 i {
+	margin-right: 5px !important;
+}
+.strip-innar ul {
+    text-align: right;
+}
+.strip-innar ul li a {
+	width: 25px;
+	height: 25px;
+	font-size: 12px;
+}
+.strip-innar ul li a i {
+	line-height: 25px;
+}
+.logo-strip {
+	margin: 10px 0;
+}
+.logo-innar {
+	padding: 5px 0px 0px 0px;
+	width: 100%;
+}
+#cssmenu {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #444;
+	z-index: 999;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 100%;
+	position: static;
+	background: #fff;
+	left: inherit;
+	top: inherit;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 13px;
+	font-size: 12px;
+	margin-right: 5px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: inherit;
+}
+#cssmenu ul ul li a {
+	padding: 13px 15px;
+	width: 268px;
+	font-size: 12px;
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 30px;
+	height: 30px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: left;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 14px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 48%;
+	height: 200px;
+	margin-bottom: 0px;
+}
+.service-innar-image img {
+	height: 200px;
+}
+.service-innar .detals {
+	height: 200px;
+}
+.service-innar .content {
+	padding: 16% 8%;
+}
+.detals h2 {
+	font-size: 20px;
+	line-height: 200px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 4;
+	column-gap: 0;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 0px;
+	text-align: center;
+}
+.hovereffect-1:nth-child(1) {
+	height: 266px;
+}
+.hovereffect-1:nth-child(2) {
+	height: 266px;
+}
+.hovereffect-1:nth-child(3) {
+	height: 200px;
+}
+.hovereffect-1:nth-child(4) {
+	height: 198px;
+}
+.hovereffect-1:nth-child(5) {
+	height: 260px;
+}
+.hovereffect-1:nth-child(6) {
+	height: 139px;
+}
+.hovereffect-1:nth-child(7) {
+	height: 270px;
+}
+.hovereffect-1:nth-child(8) {
+	height: 262px;
+}
+.hovereffect-1:nth-child(9) {
+	height: 198px;
+}
+.hovereffect-1:nth-child(10) {
+	height: 170px;
+}
+.hovereffect-1:nth-child(11) {
+	height: 158px;
+}
+.hovereffect-1:nth-child(12) {
+	height: 404px;
+}
+.hovereffect-1:nth-child(13) {
+	height: 350px;
+}
+.hovereffect-1:nth-child(14) {
+	height: 300px;
+}
+.hovereffect-1:nth-child(15) {
+	height: 290px;
+}
+.hovereffect-1 {
+	width: 240px !important;
+	margin-bottom: 10px !important;
+	margin-right: 0px;
+	margin: auto;
+	height: inherit;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+	padding: 10px 0;
+	font-size: 12px;
+}
+.footer-innar ul li span {
+	width: 60px;
+	font-weight: 600;
+	margin-right: 8px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 130px;
+	z-index: 99;
+}
+.pg-banner-content h1 {
+	font-size: 40px;
+}
+.pg-banner-content h2 {
+	font-size: 18px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 0px;
+}
+.about-pg-in-image img {
+	height: 370px;
+	object-fit: cover;
+	object-position: center;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: left;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 10px;
+}
+.about-pg-in ul li {
+	width: 49%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: 300px;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 30%;
+	margin: 5px 0px;
+	margin-top: 0;
+}
+.shirt-innar-image img {
+	height: 300px;
+	object-position: 0 0;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-block;
+	width: 100%;
+}
+.works .filtering span {
+	font-size: 11px;
+	padding: 10px;
+	margin-top: 0;
+	margin-right: 0px;
+	letter-spacing: 1px;
+	text-align: center;
+}
+.works .no-padding {
+	padding-right: 10px;
+	padding-left: 10px;
+}
+.works .no-padding .item-img {
+	margin-right: 0px !important;
+	margin-bottom: 25px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: 406px;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 0px;
+	width: 100%;
+	margin-top: 10px;
+}
+.contact-details {
+	margin: 10px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+}
+@media only screen and (min-width:800px) and (max-width:999px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar h1 {
+	margin: 0px 0;
+	margin-top: 8px;
+	margin-right: 5px !important;
+	font-size: 12px;
+}
+.strip-innar h1 i {
+	margin-right: 3px !important;
+	width: 20px;
+	height: 20px;
+	line-height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul {
+    text-align: right;
+}
+.strip-innar ul li a {
+	width: 20px;
+	height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul li a i {
+	line-height: 20px;
+}
+.logo-strip {
+	margin: 0px 0;
+}
+.logo-innar {
+	padding: 15px 0px 15px 0px;
+	width: 100%;
+}
+#cssmenu {
+	padding-top: 20px;
+	padding-bottom: 10px;
+	color: #444;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 100%;
+	position: static;
+	background: #fff;
+	left: inherit;
+	top: inherit;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 10px;
+	font-size: 10px;
+	margin-right: 2px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: inherit;
+}
+#cssmenu ul ul li a {
+	padding: 12px 15px;
+	width: 222px;
+	font-size: 10px;
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 30px;
+	height: 30px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: left;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 14px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 48%;
+	height: 200px;
+	margin-bottom: 0px;
+}
+.service-innar-image img {
+	height: 200px;
+}
+.service-innar .detals {
+	height: 200px;
+}
+.service-innar .content {
+	padding: 16% 8%;
+}
+.detals h2 {
+	font-size: 20px;
+	line-height: 200px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 3;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 10px;
+	text-align: center;
+}
+.hovereffect-1 {
+	width: 90% !important;
+	margin-bottom: 20px !important;
+	margin-right: 0px;
+	margin: auto;
+	height: 200px !important;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 80px;
+}
+.pg-banner-content h1 {
+	font-size: 40px;
+}
+.pg-banner-content h2 {
+	font-size: 18px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 0px;
+}
+.about-pg-in-image img {
+	height: 370px;
+	object-fit: cover;
+	object-position: center;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: left;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 10px;
+}
+.about-pg-in ul li {
+	width: 49%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: 300px;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 32%;
+	margin: 5px 0px;
+	margin-top: 0;
+}
+.shirt-innar-image img {
+	height: 250px;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-block;
+	width: 100%;
+}
+.works .filtering span {
+	font-size: 12px;
+	padding: 10px 20px;
+	margin-top: 0;
+	margin-right: 0px;
+	letter-spacing: 1px;
+	text-align: center;
+}
+.works .no-padding {
+	padding-right: 15px;
+	padding-left: 15px;
+}
+.works .no-padding .item-img {
+	margin-right: 0px !important;
+	margin-bottom: 25px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: 406px;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 0px;
+	width: 100%;
+	margin-top: 10px;
+}
+.contact-details {
+	margin: 10px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+}
+@media only screen and (min-width:768px) and (max-width:799px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar h1 {
+	margin: 0px 0;
+	margin-top: 8px;
+	margin-right: 5px !important;
+	font-size: 12px;
+}
+.strip-innar h1 i {
+	margin-right: 3px !important;
+	width: 20px;
+	height: 20px;
+	line-height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul {
+    text-align: right;
+}
+.strip-innar ul li a {
+	width: 20px;
+	height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul li a i {
+	line-height: 20px;
+}
+.logo-strip {
+	margin: 0px 0;
+}
+.logo-innar {
+	padding: 15px 0px 0px 0px;
+	width: 100%;
+}
+#cssmenu {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #444;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 768px;
+	position: absolute;
+	background: #fff;
+	left: -212px;
+	top: 66px;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 10px 13px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: 0;
+}
+#cssmenu ul ul li a {
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 30px;
+	height: 30px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: left;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 14px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 48%;
+	height: 200px;
+	margin-bottom: 0px;
+}
+.service-innar-image img {
+	height: 200px;
+}
+.service-innar .detals {
+	height: 200px;
+}
+.service-innar .content {
+	padding: 16% 8%;
+}
+.detals h2 {
+	font-size: 20px;
+	line-height: 200px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 3;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 10px;
+	text-align: center;
+}
+.hovereffect-1 {
+	width: 90% !important;
+	margin-bottom: 20px !important;
+	margin-right: 0px;
+	margin: auto;
+	height: 200px !important;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 80px;
+}
+.pg-banner-content h1 {
+	font-size: 40px;
+}
+.pg-banner-content h2 {
+	font-size: 18px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 0px;
+}
+.about-pg-in-image img {
+	height: 370px;
+	object-fit: cover;
+	object-position: center;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: left;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 10px;
+}
+.about-pg-in ul li {
+	width: 49%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: 300px;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 32%;
+	margin: 5px 0px;
+	margin-top: 0;
+}
+.shirt-innar-image img {
+	height: 250px;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-block;
+	width: 100%;
+}
+.works .filtering span {
+	font-size: 12px;
+	padding: 10px 20px;
+	margin-top: 0;
+	margin-right: 0px;
+	letter-spacing: 1px;
+	text-align: center;
+}
+.works .no-padding {
+	padding-right: 15px;
+	padding-left: 15px;
+}
+.works .no-padding .item-img {
+	margin-right: 0px !important;
+	margin-bottom: 25px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: 406px;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 0px;
+	width: 100%;
+	margin-top: 10px;
+}
+.contact-details {
+	margin: 10px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+}
+@media only screen and (min-width:480px) and (max-width:767px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar {
+	margin: 2px 0;
+}
+.strip-innar h1 {
+	margin-right: 0px !important;
+	margin: 2px 0;
+	font-size: 12px;
+}
+.strip-innar ul {
+	text-align: left;
+	display:none;
+}
+.strip-innar ul li a {
+	width: 25px;
+	height: 25px;
+	font-size: 12px;
+}
+.strip-innar ul li a i {
+	line-height: 25px;
+}
+.logo-strip {
+	margin: 0px 0;
+}
+.logo-innar {
+	padding: 14px 0px 0px 0px;
+	width: 70%;
+}
+#cssmenu {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #444;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 480px;
+	position: absolute;
+	background: #fff;
+	left: -255px;
+	top: 66px;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 10px 13px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: 0;
+}
+#cssmenu ul ul li a {
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 25px;
+	height: 25px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 25px;
+	height: 25px;
+	line-height: 25px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 16px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 48%;
+	height: 200px;
+	margin-bottom: 0px;
+}
+.service-innar-image img {
+	height: 200px;
+}
+.service-innar .detals {
+	height: 200px;
+}
+.detals h2 {
+	font-size: 18px;
+	line-height: 200px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 2;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 10px;
+	text-align: center;
+}
+.hovereffect-1 {
+	width: 90% !important;
+	margin-bottom: 20px !important;
+	margin-right: 0px;
+	margin: auto;
+	height: 200px !important;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 50px;
+}
+.pg-banner-content h1 {
+	font-size: 24px;
+}
+.pg-banner-content h2 {
+	font-size: 14px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 20px;
+}
+.about-pg-in-image img {
+	height: auto;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: center;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 18px;
+}
+.about-pg-in ul li {
+	width: 100%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: auto;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 49%;
+	margin: 5px 0px;
+	margin-top: 0;
+}
+.shirt-innar-image img {
+	height: 250px;
+	object-position: center top;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-grid;
+	width: 100%;
+}
+.works .filtering span {
+	line-height: 35px;
+	font-size: 12px;
+	margin: 3px 0px;
+	padding: 0;
+	margin-top: 0;
+	letter-spacing: 1px;
+	text-align: center;
+	height: 35px;
+}
+.works .no-padding {
+	right: 0 !important;
+}
+.works .no-padding .item-img {
+	margin-right: 0px;
+	margin-bottom: 10px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: auto;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 10px;
+}
+.contact-details {
+	margin: 8px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+}
+@media only screen and (min-width:360px) and (max-width:479px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar {
+	margin: 2px 0;
+}
+.strip-innar h1 {
+	margin-right: 0px !important;
+	margin: 2px 0;
+	font-size: 11px;
+}
+.strip-innar h1 i {
+	margin-right: 5px;
+	width: 25px;
+	height: 25px;
+	line-height: 25px;
+	font-size: 12px;
+}
+.strip-innar ul {
+	text-align: left;
+	display:none;
+}
+.strip-innar ul li a {
+	width: 25px;
+	height: 25px;
+	font-size: 12px;
+}
+.strip-innar ul li a i {
+	line-height: 25px;
+}
+.logo-strip {
+	margin: 0px 0;
+}
+.logo-innar {
+	padding: 15px 0px 0px 0px;
+}
+#cssmenu {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #444;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 360px;
+	position: absolute;
+	background: #fff;
+	left: -195px;
+	top: 66px;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 10px 13px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: 0;
+}
+#cssmenu ul ul li a {
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 25px;
+	height: 25px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 25px;
+	height: 25px;
+	line-height: 25px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 16px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 90%;
+	height: 215px;
+	margin-bottom: 15px;
+}
+.service-innar-image img {
+	height: 215px;
+}
+.service-innar .detals {
+	height: 215px;
+}
+.detals h2 {
+	font-size: 22px;
+	line-height: 215px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 1;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 10px;
+}
+.hovereffect-1 {
+	width: 90% !important;
+	margin-bottom: 15px !important;
+	margin-right: 0px;
+	margin: auto;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 30px;
+}
+.pg-banner-content h1 {
+	font-size: 24px;
+}
+.pg-banner-content h2 {
+	font-size: 14px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 20px;
+}
+.about-pg-in-image img {
+	height: auto;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: center;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 18px;
+}
+.about-pg-in ul li {
+	width: 100%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: auto;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 100%;
+	margin: 10px 0px;
+}
+.shirt-innar-image img {
+	height: auto;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-grid;
+	width: 100%;
+}
+.works .filtering span {
+	line-height: 35px;
+	font-size: 12px;
+	margin: 3px 0px;
+	padding: 0;
+	margin-top: 0;
+	letter-spacing: 1px;
+	text-align: center;
+	height: 35px;
+}
+.works .no-padding {
+	right: 0 !important;
+}
+.works .no-padding .item-img {
+	margin-right: 0px;
+	margin-bottom: 10px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: auto;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 10px;
+}
+.contact-details {
+	margin: 15px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+}
+@media only screen and (min-width:320px) and (max-width:359px) {
+#ninja-slider .fs-icon {
+	width: 60px;
+	height: 40px;
+	line-height: 40px;
+}
+#scrollToTop {
+	right: 25px;
+}
+.strip-innar {
+	margin: 2px 0;
+}
+.strip-innar h1 {
+	margin-right: 0px !important;
+	margin: 2px 0;
+	font-size: 10px;
+}
+.strip-innar h1 i {
+	margin-right: 2px;
+	width: 20px;
+	height: 20px;
+	line-height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul {
+	text-align: left;
+	display:none;
+}
+.strip-innar ul li a {
+	width: 20px;
+	height: 20px;
+	font-size: 10px;
+}
+.strip-innar ul li a i {
+	line-height: 20px;
+}
+.logo-strip {
+	margin: 0px 0;
+}
+.logo-innar {
+	padding: 15px 0px 0px 0px;
+}
+#cssmenu {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	color: #444;
+}
+#cssmenu #menu-button {
+	color: #444;
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	font-family: 'Roboto', sans-serif;
+}
+#cssmenu #menu-button::before {
+	background: #444;
+}
+#cssmenu #menu-button::after {
+	border-top: 2px solid #444;
+	border-bottom: 2px solid #444;
+	padding-top: 4px;
+}
+#cssmenu ul {
+	width: 320px;
+	position: absolute;
+	background: #fff;
+	left: -175px;
+	top: 66px;
+}
+#cssmenu #menu-button.menu-opened::before {
+	background: #444;
+}
+#cssmenu #menu-button.menu-opened::after {
+	background: #444;
+	padding: 1px;
+}
+#cssmenu > ul > li > a {
+	padding: 10px 13px;
+}
+#cssmenu .submenu-button {
+	height: 32px;
+	width: 40px;
+}
+#cssmenu .submenu-button::before {
+	top: 15px;
+	right: 20px;
+	background: #444;
+}
+#cssmenu .submenu-button::after {
+	top: 18px;
+	right: 17px;
+	background: #444;
+}
+#cssmenu .submenu-button.submenu-opened {
+	background: #444;
+}
+#cssmenu ul ul, #cssmenu ul ul ul, #cssmenu.align-right ul ul {
+	top: 0;
+}
+#cssmenu ul ul li a {
+	color: #444;
+}
+.banner {
+	height: auto !important;
+}
+.carousel-zoom {
+	height: auto;
+}
+.item.active img {
+	height: auto !important;
+}
+.item img {
+	height: auto !important;
+}
+.carousel-control {
+	top: 40%;
+	width: 25px;
+	height: 25px;
+}
+.carousel-control .glyphicon-chevron-left, .carousel-control .glyphicon-chevron-right {
+	font-size: 10px;
+	width: 25px;
+	height: 25px;
+	line-height: 25px;
+	border: 0;
+	border-radius: 0%;
+}
+.about-main {
+	padding: 20px 0;
+	padding-bottom: 10px;
+}
+.about-innar {
+	padding-right: 10px;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.about-innar h1 {
+	font-size: 26px;
+}
+.about-innar h2 {
+	font-size: 16px;
+	margin: 10px 0;
+	line-height: 25px;
+}
+.about-innar p {
+	font-size: 13px;
+	line-height: 24px;
+}
+.about-innar a {
+	font-size: 13px;
+	padding: 5px 20px;
+}
+.gallery-text {
+	margin-top: 20px;
+}
+.gallery-text h1 {
+	font-size: 26px;
+	margin: 0px 0;
+}
+.service-main {
+	padding-bottom: 10px;
+}
+.service-innar {
+	width: 90%;
+	height: 215px;
+	margin-bottom: 15px;
+}
+.service-innar-image img {
+	height: 215px;
+}
+.service-innar .detals {
+	height: 215px;
+}
+.detals h2 {
+	font-size: 22px;
+	line-height: 215px;
+}
+.content p a {
+	padding: 4px 18px;
+}
+.gallery-main {
+	width: 100%;
+	columns: 1;
+	margin-top: 0px;
+	padding: 30px 0;
+	padding-bottom: 10px;
+}
+.hovereffect-1 {
+	width: 90% !important;
+	margin-bottom: 15px !important;
+	margin-right: 0px;
+	margin: auto;
+}
+#ninja-slider-prev, #ninja-slider-next, #ninja-slider-pager {
+	display: block;
+}
+.testimonial4_indicators .carousel-indicators {
+	bottom: 0px;
+}
+.footer-main {
+	padding: 30px 0;
+	padding-bottom: 0px;
+}
+.footer-innar {
+	margin-bottom: 30px;
+}
+.footer-innar ul li {
+	line-height: 20px;
+}
+/*about-section*/
+.pg-banner-image img {
+	height: auto;
+}
+.pg-banner-content {
+	top: 30px;
+}
+.pg-banner-content h1 {
+	font-size: 24px;
+}
+.pg-banner-content h2 {
+	font-size: 14px;
+	font-weight: 500;
+}
+.pg-banner-content h2 a {
+	font-weight: 500;
+}
+.about-pg {
+	margin: 25px 0;
+}
+.about-pg-in {
+	margin-bottom: 20px;
+}
+.about-pg-in-image img {
+	height: auto;
+}
+.about-pg-in h1 {
+	font-size: 26px;
+	text-align: center;
+}
+.about-pg-in p {
+	font-size: 13px;
+	line-height: 22px;
+	margin-bottom: 18px;
+}
+.about-pg-in ul li {
+	width: 100%;
+	font-size: 12px;
+	margin: 8px 0;
+}
+.about-pg-in ul li i {
+	font-size: 14px;
+	margin-right: 8px;
+}
+/*about-section*/
+
+/*service-section*/
+.pg-wrap {
+	margin: 25px 0;
+}
+.services-box h1 {
+	font-size: 20px;
+}
+.services-box hr {
+	height: 2px;
+	margin: 10px 0;
+}
+.services-box-image img {
+	height: auto;
+}
+/*shirt-section*/
+.shirt-main {
+	margin: 25px 0;
+}
+.shirt-innar {
+	width: 100%;
+	margin: 10px 0px;
+}
+.shirt-innar-image img {
+	height: auto;
+}
+/*shirt-section*/
+
+/*gallery-section*/
+.works .gallery {
+	margin-bottom: 0px;
+}
+.works .filtering .filter {
+	margin-top: 0;
+	display: inline-grid;
+	width: 100%;
+}
+.works .filtering span {
+	line-height: 35px;
+	font-size: 12px;
+	margin: 3px 0px;
+	padding: 0;
+	margin-top: 0;
+	letter-spacing: 1px;
+	text-align: center;
+	height: 35px;
+}
+.works .no-padding {
+	right: 0 !important;
+}
+.works .no-padding .item-img {
+	margin-right: 0px;
+	margin-bottom: 10px;
+	width: 100%;
+}
+/*gallery-section*/
+
+/*contact-section*/
+.contact-main-2 {
+	padding-bottom: 20px !important;
+	padding: 20px 0;
+}
+.contact-innar {
+	margin-bottom: 10px;
+}
+.contact-innar h1 {
+	font-size: 26px;
+	line-height: 45px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.contact-innar h1 span {
+	font-size: 26px;
+}
+.contact-bg {
+	height: auto;
+	padding: 20px 15px;
+	padding-bottom: 10px;
+}
+.contact-details i {
+	font-size: 14px;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+}
+.contact-details-right {
+	padding-left: 10px;
+}
+.contact-details {
+	margin: 15px 0;
+}
+.contact-innar-2-form {
+	padding: 15px 0px;
+}
+.contact-innar-2-text {
+	height: 35px;
+}
+.contact-innar-2-submit {
+	padding: 8px 40px;
+	width: 100%;
+}
+/*contact-section*/
+
+
+}
